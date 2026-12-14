@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tree Canopy Analysis</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>🌳 Tree Canopy Analysis</h1>
+        <p>AI-Based Green Area Detection System</p>
+    </header>
+
+    <main class="container">
+
+        <section class="upload-box">
+            <h2>Upload Tree Image</h2>
+
+            <input type="file" id="imageInput" accept="image/*">
+
+            <div class="preview-container">
+                <img id="imagePreview" src="" alt="Image Preview">
+            </div>
+
+            <button id="analyzeBtn" disabled>
+                Analyze Image
+            </button>
+
+            <p id="statusMessage">Please upload an image.</p>
+        </section>
+
+        <section class="result-box">
+            <h2>Analysis Results</h2>
+
+            <div class="result-card">
+                <h3>Total Green Regions</h3>
+                <p id="treeCount">--</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Canopy Density</h3>
+                <p id="canopyDensity">--%</p>
+            </div>
+
+            <div class="result-card">
+                <h3>Analysis Status</h3>
+                <p id="analysisStatus">Waiting...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
